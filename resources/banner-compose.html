@@ -1,0 +1,22 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Profile banner</title>
+<!-- Source of resources/banner.webp. Render at 1584x624 and convert to WebP; see CLAUDE.md. -->
+<style>
+html, body { margin: 0; padding: 0; background: #0f0d1a; }
+/* The gradient matches the top row of the illustration, so the text band and the image meet without a seam. */
+.c { position: relative; width: 1584px; height: 624px; overflow: hidden;
+     background: linear-gradient(90deg, #0f0d1a 0%, #141023 14%, #19122b 28%, #211539 43%, #1c1330 57%, #21153c 72%, #290f4f 86%, #4c3567 100%); }
+.c img { position: absolute; left: 0; top: 228px; width: 1584px; height: 396px; display: block; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 90px); mask-image: linear-gradient(to bottom, transparent 0, #000 90px); }
+.rule { position: absolute; left: 88px; top: 44px; width: 52px; height: 4px; background: #9F55FF; }
+.name { position: absolute; left: 86px; top: 56px; font: 400 92px/1 Georgia, 'Iowan Old Style', 'Times New Roman', serif; letter-spacing: -1.5px; color: #F4F1EC; white-space: nowrap; }
+.tag { position: absolute; left: 90px; top: 158px; font: 400 22px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.2px; color: #B4BAC4; white-space: nowrap; }
+.eyebrow { position: absolute; left: 90px; top: 198px; font: 400 16px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2.4px; color: #9AA1AB; white-space: nowrap; }
+</style>
+<div class="c">
+  <img src="../../CV/resources/linkedin-cover.png" alt="">
+  <div class="rule"></div>
+  <div class="name">Yoav Vainrich</div>
+  <div class="tag">Senior Software Engineer &amp; System Architect &middot; Developer Experience</div>
+  <div class="eyebrow">PROGRAMMING SINCE 2006</div>
+</div>

@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="resources/banner-dark.svg">
-  <img alt="Yoav Vainrich: Senior Software Engineer and System Architect, Developer Experience, programming since 2006" src="resources/banner-light.svg">
-</picture>
+<img alt="Yoav Vainrich: Senior Software Engineer and System Architect, Developer Experience, programming since 2006. An illustration of a boy at a CRT monitor, a developer at two screens, and a developer working beside an AI colleague." src="resources/banner.webp">
 
 Full stack developer from Israel. Senior Software Engineer and System Architect. Code, architecture, design, tests, CI/CD, DevOps and deploy: I take work end to end and keep it running. Since 2023 that has included AI, in the product and in how I build.
 
