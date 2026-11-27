@@ -40,6 +40,14 @@ Write-ups at [yoavain.github.io](https://yoavain.github.io/).
 
 [<img src="resources/the-weakest-link-cover.jpg" alt="The Weakest Link: a heavy iron chain on a workbench, one link snapped through" width="320">](https://yoavain.github.io/blog/the-weakest-link/)
 
+- **[Internet in Wartime](https://yoavain.github.io/he/blog/no-wifi-in-the-safe-room/)** (in Hebrew): Why a fourth mesh unit did not fix the Wi-Fi behind the safe room's steel door, and what did.
+
+[<img src="resources/no-wifi-in-the-safe-room-cover.jpg" alt="Internet in Wartime: an apartment seen from above, Wi-Fi waves fading from green to red before they reach a steel door" width="320">](https://yoavain.github.io/he/blog/no-wifi-in-the-safe-room/)
+
+- **[Taking Control of the Home Network](https://yoavain.github.io/he/blog/control-the-router/)** (in Hebrew): Swapping a consumer router for OPNsense on a mini PC, with minimal blast radius.
+
+[<img src="resources/control-the-router-cover.jpg" alt="Taking Control of the Home Network: an apartment seen from above, a mini PC and a shield by the front door, glowing cables running to the rooms" width="320">](https://yoavain.github.io/he/blog/control-the-router/)
+
 ### What I reach for
 
 - **Every day**: TypeScript, Node.js, React, GraphQL / Apollo
