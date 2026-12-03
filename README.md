@@ -48,6 +48,10 @@ Write-ups at [yoavain.github.io](https://yoavain.github.io/).
 
 [<img src="resources/control-the-router-cover.jpg" alt="Taking Control of the Home Network: an apartment seen from above, a mini PC and a shield by the front door, glowing cables running to the rooms" width="320">](https://yoavain.github.io/he/blog/control-the-router/)
 
+- **[Building a Home Lab](https://yoavain.github.io/he/blog/build-your-homelab/)** (in Hebrew): Proxmox on a used office PC, managed by Claude Code, from the install to a restored backup.
+
+[<img src="resources/build-your-homelab-cover.jpg" alt="Building a Home Lab: an apartment seen from above, a mini PC on a small rack with glowing cubes rising from it, cables running to the rooms" width="320">](https://yoavain.github.io/he/blog/build-your-homelab/)
+
 ### What I reach for
 
 - **Every day**: TypeScript, Node.js, React, GraphQL / Apollo
