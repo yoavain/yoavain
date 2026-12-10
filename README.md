@@ -52,6 +52,10 @@ Write-ups at [yoavain.github.io](https://yoavain.github.io/).
 
 [<img src="resources/build-your-homelab-cover.jpg" alt="Building a Home Lab: an apartment seen from above, a mini PC on a small rack with glowing cubes rising from it, cables running to the rooms" width="320">](https://yoavain.github.io/he/blog/build-your-homelab/)
 
+- **[A DNS Server That Survives a Reboot](https://yoavain.github.io/he/blog/pi-hole-homage/)** (in Hebrew): A tribute to a six-year-old Pi-hole guide: install on a Raspberry Pi with Unbound, then a second Pi-hole that Claude Code builds on Proxmox, kept in sync.
+
+[<img src="resources/pi-hole-homage-cover.jpg" alt="A DNS Server That Survives a Reboot: an apartment seen from above without a ceiling, a rack with two computers in one corner, funnels stopping red dots while blue-green dots pass" width="320">](https://yoavain.github.io/he/blog/pi-hole-homage/)
+
 ### What I reach for
 
 - **Every day**: TypeScript, Node.js, React, GraphQL / Apollo
