@@ -14,9 +14,9 @@ Off the clock I write small Node tools that fix annoying things, mostly around n
 
 ### Also, this puzzle game
 
-**[Calendar Puzzle](https://calendar-puzzle.yoavain.org/)**: Fit eight pieces onto the board so only today's month and day stay uncovered. Plays in the browser, no install. [source](https://github.com/yoavain/calendar-puzzle)
+**[Calendar Puzzle](https://calendar-puzzle.yoavain.org/)**: Fit the pieces onto the board so only today's date stays uncovered. Play Normal with eight pieces, or Hard with ten pieces and the weekday. Plays in the browser, no install. [source](https://github.com/yoavain/calendar-puzzle)
 
-[<img src="resources/puzzle-promo.webp" alt="Calendar Puzzle animation: eight coloured pieces fly onto a board of months and days and solve it" width="640">](https://calendar-puzzle.yoavain.org/)
+[<img src="resources/puzzle-promo.webp" alt="Calendar Puzzle animation: a wooden board turns over to Hard mode, and ten pieces solve it" width="640">](https://calendar-puzzle.yoavain.org/)
 
 ### Contributed to
 
