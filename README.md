@@ -56,6 +56,10 @@ Write-ups at [yoavain.github.io](https://yoavain.github.io/).
 
 [<img src="resources/pi-hole-homage-cover.jpg" alt="A DNS Server That Survives a Reboot: an apartment seen from above without a ceiling, a rack with two computers in one corner, funnels stopping red dots while blue-green dots pass" width="320">](https://yoavain.github.io/he/blog/pi-hole-homage/)
 
+- **[Never Miss a Bill Again](https://yoavain.github.io/he/blog/bills-dashboard/)** (in Hebrew): A mail server at home, Paperless-ngx and a dashboard that knows how each bill behaves and shows what is missing, all built by Claude Code.
+
+[<img src="resources/bills-dashboard-cover.jpg" alt="Never Miss a Bill Again: a dark panel with four bill cards, three with a paper and a green check mark, and an empty glowing slot on the electricity card" width="320">](https://yoavain.github.io/he/blog/bills-dashboard/)
+
 ### What I reach for
 
 - **Every day**: TypeScript, Node.js, React, GraphQL / Apollo
